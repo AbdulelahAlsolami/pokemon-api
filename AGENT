@@ -1,0 +1,39 @@
+Lesson Notes
+const baseURL = 'https://pokeapi.co/api/v2/pokemon';
+
+PHASE 01
+copy mongodb to pokemongodb
+copy superhero-api to pokemon-api
+copy superhero-json to pokemon-json
+copy superhero-server to pokemon-server
+
+PHASE 02
+cd into pokemon-json
+modify script.js to fetch pokemons from const baseURL = 'https://pokeapi.co/api/v2/pokemon';
+save the pokemons to pokemons.json
+
+PHASE 03 
+copy pokemon-json/pokemons.json to pokemongodb
+rename seedCharacters.js to seedPokemons.js
+refactor seedPokemons.js to insert and delete pokemons to and from mongodb
+modify the package.json scripts to handle pokemons
+
+PHASE 04
+cd into pokemon-server/models
+rename SuperheroCharacter.js to Pokemon.js
+refactor Pokemon.js to a Pokemon Schema
+
+PHASE 05
+cd into pokemon-server/routes
+rename SuperheroCharacter.js to Pokemon.js
+refactor Pokemon.js to handle Pokemon routes
+refactor server.js to handle Pokemon routes
+
+PHASE 06
+cd into pokemon-api
+refactor script.js to fetch and display pokemon data
+modify the index.html and style.css to incorporate those from pokemon-api/pokemon-generator
+
+PHASE 07
+cd into pokemon-api
+refactor script.js to fetch and display pokemon data for pokemon entered into the search input
